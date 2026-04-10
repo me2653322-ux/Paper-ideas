@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Quicksand", "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-soft-pink: #FFF0F5;
+  --color-cute-pink: #FFB6C1;
+  --color-accent-pink: #FF69B4;
+  --color-soft-beige: #F5F5DC;
+  --color-warm-white: #FFFAF0;
+}
+
+@layer base {
+  body {
+    @apply bg-warm-white text-gray-800 font-sans antialiased;
+  }
+}
+
+.cute-shadow {
+  box-shadow: 0 8px 30px rgba(255, 182, 193, 0.3);
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-md border border-white/20;
+}
